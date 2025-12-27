@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+dist
+.git
+.gitignore
+README.md
+ARCHITECTURE.md
+TESTING.md
+PROJECT_SUMMARY.md
+QUICK_START.md
+*.md
+.vscode
+.idea
+.DS_Store
+scripts
+postman_collection.json
+
